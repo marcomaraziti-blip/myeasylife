@@ -19,7 +19,7 @@ nav{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:
 <body><main>
 <header><img src="logo.png" alt=""><a href="index.html">MYEASYLIFE</a></header>
 <h1>Informativa privacy</h1>
-<div class="data">Ultimo aggiornamento: 28 novembre 2026</div>
+<div class="data">Ultimo aggiornamento: 1 dicembre 2026</div>
 <p>Questa informativa spiega quali dati tratta l'app <strong>MYEASYLIFE</strong>, perché e con quali garanzie, ai sensi del Regolamento (UE) 2016/679 (GDPR).</p>
 
 <h2>Titolare del trattamento</h2>
@@ -31,8 +31,8 @@ nav{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:
 <tr><td>Email o identificativo Apple (Accedi con Apple)</td><td>Creare l'account e accedere da più dispositivi</td></tr>
 <tr><td>Nome, codice fiscale e indirizzo (facoltativi)</td><td>Compilare le buste paga dei tuoi collaboratori domestici</td></tr>
 <tr><td>Scadenze, beni, polizze, note e IBAN che inserisci</td><td>Mostrarteli e ricordarti le scadenze</td></tr>
-<tr><td>Movimenti bancari dagli estratti conto che carichi</td><td>Dividere entrate e spese per categoria e mostrarti i grafici</td></tr>
-<tr><td>Documenti che carichi (PDF, estratti conto)</td><td>Conservarli nel tuo archivio</td></tr>
+<tr><td>Movimenti bancari dagli estratti conto che carichi (data, descrizione, importo, categoria) ed eventuale saldo del conto</td><td>Dividere entrate e spese per categoria, mostrarti i grafici e la liquidità nel patrimonio</td></tr>
+<tr><td>Foto del profilo (facoltativa)</td><td>Mostrarla nell'app sui tuoi dispositivi</td></tr>
 <tr><td>Dati dei tuoi collaboratori domestici (nome, codice fiscale, codice INPS, ore, retribuzione)</td><td>Calcolare buste paga, ferie, TFR e contributi</td></tr>
 <tr><td>Token per le notifiche push del dispositivo</td><td>Inviarti i promemoria</td></tr>
 </table>
@@ -43,14 +43,21 @@ nav{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:
 
 <h2>Dove sono i dati</h2>
 <p>I dati sono salvati nell'Unione Europea (Irlanda) su <strong>Supabase</strong>, protetti da cifratura in transito e a riposo. Ogni utente può accedere solo ai propri dati (controllo di accesso a livello di riga). Sul telefono una copia è conservata con la protezione dei file di iOS e, se lo attivi, l'app si apre solo con Face ID.</p>
+<div class="card"><p><strong>Conserviamo solo i dati che confermi, mai i documenti.</strong></p>
+<ul>
+<li><strong>Estratti conto in PDF, bollette e avvisi di pagamento</strong>: li legge il tuo iPhone; non vengono inviati né conservati. Salviamo solo i movimenti o la scadenza che confermi.</li>
+<li><strong>Estratti conto in formato CSV o Excel</strong> (es. BPER, American Express, PayPal, Revolut): vengono caricati nel tuo spazio privato solo per leggerli, poi cancellati subito dopo l'importazione. Se l'importazione si interrompe, il file viene cancellato automaticamente entro un'ora.</li>
+<li><strong>Foto di documenti d'identità e polizze</strong>: il testo viene letto sul tuo iPhone per ricavare numero e scadenza; le foto non vengono salvate né inviate.</li>
+</ul></div>
+<p>Le notifiche sulla schermata di blocco mostrano titolo e importo della scadenza; puoi disattivare i dettagli in Account › Promemoria, e comparirà solo "Hai una scadenza da controllare". Il confronto delle offerte luce e gas usa i dati pubblici del Portale Offerte di ARERA: non inviamo nessun tuo dato al portale.</p>
 <p>L'analisi del testo dei documenti avviene <strong>sul tuo iPhone</strong> con Apple Intelligence: il contenuto non viene inviato a servizi di intelligenza artificiale esterni.</p>
 
 <h2>Fornitori che ci aiutano</h2>
 <table>
 <tr><th>Fornitore</th><th>Servizio</th></tr>
-<tr><td>Supabase Inc.</td><td>Database, archivio documenti e account (server nell'UE)</td></tr>
+<tr><td>Supabase Inc.</td><td>Database, account e spazio temporaneo per la lettura degli estratti (server nell'UE)</td></tr>
 <tr><td>Apple Inc.</td><td>Accedi con Apple e notifiche push</td></tr>
-<tr><td>Resend Inc.</td><td>Invio delle email di promemoria, se le attivi</td></tr>
+<tr><td>Resend Inc.</td><td>Invio delle email di promemoria, se le attivi (riceve il tuo indirizzo email e le scadenze del riepilogo)</td></tr>
 </table>
 <p>Eventuali trasferimenti fuori dall'UE avvengono con le garanzie previste dal GDPR (clausole contrattuali standard o Data Privacy Framework).</p>
 
